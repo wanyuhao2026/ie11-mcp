@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE">
+<title>IE11 MCP 本地测试页</title>
+<style>
+body { font-family: "Microsoft YaHei", sans-serif; margin: 40px; }
+input, button { font-size: 16px; padding: 6px 12px; }
+#result { margin-top: 20px; color: #c00; font-weight: bold; }
+table { border-collapse: collapse; margin-top: 20px; }
+td, th { border: 1px solid #999; padding: 6px 14px; }
+</style>
+</head>
+<body>
+<h1 id="title">IE11 测试页</h1>
+<p id="para">这是一个用于验证 Selenium + IEDriverServer 的本地页面。</p>
+
+<label>用户名: <input id="username" type="text" value=""></label><br><br>
+<label>密码: <input id="password" type="password" value=""></label><br><br>
+<button id="btn" onclick="doLogin()">登录</button>
+
+<div id="result"></div>
+
+<table id="tbl">
+<tr><th>编号</th><th>名称</th></tr>
+<tr><td>1</td><td>测试项 A</td></tr>
+<tr><td>2</td><td>测试项 B</td></tr>
+</table>
+
+<select id="sel">
+<option value="a">选项A</option>
+<option value="b">选项B</option>
+</select>
+
+<script>
+function doLogin() {
+    var u = document.getElementById("username").value;
+    var p = document.getElementById("password").value;
+    document.getElementById("result").innerText =
+        "已提交: 用户=" + u + ", 密码长度=" + p.length;
+}
+</script>
+</body>
+</html>

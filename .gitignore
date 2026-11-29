@@ -1,0 +1,5 @@
+iedriver.log
+screenshots/
+__pycache__/
+*.pyc
+smoke.png
